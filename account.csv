@@ -1,0 +1,13 @@
+id,name,email,password,avatar,role,ownerId,createdAt,updatedAt
+1,"Trần Nam",admin@order.com,$2b$10$K7IpLeIw.srw/I.C9C9nJOj1rNAfyDiW1S2wJs8Z7fIqau3hXOdfm,http://localhost:4000/static/2c03756556ca49059737035d0aea56cb.jpg,Owner,,2024-05-23 02:53:55,2026-01-27 06:46:43
+9,"Nguyễn Phương Hằng",nhanvien1@gmail.com,$2b$10$l8/8j2Lwt6Yl.kVR7h4RS.zvrOHI4fI2Q7vkwbF2F0.T3PhFsxVny,https://api-bigboy.duthanhduoc.com/static/0d2b6ca5fd164ec1a3e7a8d7486e522c.png,Employee,,2025-06-10 08:03:27,2025-06-10 08:22:44
+10,"Phạm Công Danh",nhanvien2@gmail.com,$2b$10$g.J.naBY9rePFeKwxIN39eBwhOMRb5rqAD9cAWcA.DxLILQ6NizVi,https://api-bigboy.duthanhduoc.com/static/02a469b160224de7a41099f476ff5776.png,Employee,,2025-06-10 08:03:44,2025-06-10 08:22:44
+11,"Phạm Huỳnh Anh",nhanvien3@gmail.com,$2b$10$LrFx7JXzuGs9qj1K9WWrzOpjGCVRY.OfRU18VLDNGJhl3XGNI.Fey,https://api-bigboy.duthanhduoc.com/static/a06fa1129c034adf8477ed3b76264b89.png,Employee,,2025-06-10 08:03:56,2025-06-10 08:22:44
+12,"Phạm Liên Hoa",nhanvien4@gmail.com,$2b$10$ug5CoSfEhsQdfiUDLOR3TuGLuA5VoQViEhQ5Ar66KgNXZk4GPXREm,https://api-bigboy.duthanhduoc.com/static/fc743bbda6334d879a3b3b6dd0cd7920.png,Employee,,2025-06-10 08:04:16,2025-06-10 08:22:44
+13,"Trần Chí Thọ",nhanvien5@gmail.com,$2b$10$8zTJOi3BNG/nyRhmE7BnBOB99SFhekMgx2GYkDnHMcr3bpSyodaBO,https://api-bigboy.duthanhduoc.com/static/77f3154549bb44abaaa5e4b4fe6518b0.png,Employee,,2025-06-10 08:04:28,2025-06-10 08:22:44
+14,"Trần Khánh An",nhanvien6@gmail.com,$2b$10$ofB8NMTFGUvBE07P3QqFoOPiA0ACCWI1zP2BBPVN8LRKTiydWGUPy,https://api-bigboy.duthanhduoc.com/static/7b17371c931b4dafbfe239e1974024ff.png,Employee,,2025-06-10 08:04:40,2025-06-10 08:22:44
+15,"Trần Hà Linh",nhanvien7@gmail.com,$2b$10$Z6YtPFXcOJ/JGXVs4Zh4T.76PstihapHDM4jocMZHPoz/q96AoCXq,https://api-bigboy.duthanhduoc.com/static/5358325ae9fb42dca43b46b2bd75559a.jpg,Employee,,2025-06-10 08:04:48,2025-06-10 08:22:44
+16,"Nguyễn Thanh Tùng",nhanvien8@gmail.com,$2b$10$taFfsJBrcj8zZl1.xaHH2OluO/T.uTiM0UbYirdrOua5Y/bff446m,https://api-bigboy.duthanhduoc.com/static/50b609abc23a483cb58f7ac581ba4ba7.jpg,Employee,,2025-06-10 08:04:59,2025-06-10 08:22:44
+17,"Nguyễn Thanh Hưng",nhanvien9@gmail.com,$2b$10$SOMwbs1TQEbh3hcPdc4qmOXn17O2XdyEWuX1eW1s8gwRYK3n9onma,,Employee,,2025-06-10 08:05:11,2025-06-10 08:05:11
+18,"Nguyễn Trần Thúy Vi",nhanvien10@gmail.com,$2b$10$sCryDDmo7Z4YlXAJORCEXOAPViWE8Z4OgvKej6FhfHU7cvAs7VMwu,,Employee,,2025-06-10 08:05:25,2025-06-10 08:05:25
+19,"bò",bo123@gmail.com,$2b$10$D22nnwcpD/2PP7AUuj3gvuW4/7uM/wGaSi0Jn4Xnfeb.uDPo09s0y,http://localhost:4000/static/71e3f96cc4254d2aba3387ff4d7852dd.jpg,Employee,,2026-02-02 10:03:19,2026-02-02 10:03:19
